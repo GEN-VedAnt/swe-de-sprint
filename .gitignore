@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets & local env
+.env
+.env.*
+
+# Databases & heavy raw/output data
+pgdata/
+data/raw/
+*.csv
+*.jsonl
+*.dump
+*.sql.gz
+!fixtures/*.csv
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
